@@ -4,6 +4,7 @@ body {
     margin: 0;
     padding: 20px;
     color: #222222;
+    background: #f4f8fc;
 }
 
 nav {
@@ -37,4 +38,21 @@ footer {
     padding: 16px;
     text-align: center;
     background: #eeeeee;
+}
+
+h1 {
+    color: #174a7e;
+}
+
+main section.diagnostyka {
+    border: 2px solid #174a7e;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background: #ffffff;
+}
+
+li {
+    margin-bottom: 8px;
 }
