@@ -33,6 +33,16 @@ it-sos-Robeusz/
 
 Poznano repozytorium, commit, push i pull. Przećwiczono synchronizację z GitHubem oraz organizowanie plików projektu.
 
+## Szybka diagnostyka
+
+Strona zawiera sekcję „Szybka diagnostyka komputera”, w której uczniowie znajdą proste czynności pomagające samodzielnie sprawdzić najczęstsze usterki, zanim zgłoszą problem informatykowi.
+
+Problemy, które można dzięki niej rozwiązać:
+
+- brak połączenia z internetem,
+- komputer działa bardzo wolno,
+- nie działa klawiatura lub mysz.
+
 ## Bezpieczeństwo
 
 Repozytorium nie zawiera prawdziwych haseł, tokenów ani kluczy API.
