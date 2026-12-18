@@ -56,3 +56,44 @@ main section.diagnostyka {
 li {
     margin-bottom: 8px;
 }
+
+.premiera {
+    max-width: 860px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background: #111827;
+    color: #f3f4f6;
+    text-align: center;
+    border-radius: 14px;
+}
+
+.premiera h2 {
+    color: #ffffff;
+}
+
+.premiera h3 {
+    color: #fb923c;
+    font-size: 1.6em;
+    margin: 8px 0;
+}
+
+.premiera-etykieta {
+    margin: 0;
+    color: #38bdf8;
+    font-size: 0.8em;
+    text-transform: uppercase;
+}
+
+.przycisk-zwiastun {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #ea580c;
+    color: #ffffff;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.przycisk-zwiastun:hover {
+    background: #c2410c;
+}
